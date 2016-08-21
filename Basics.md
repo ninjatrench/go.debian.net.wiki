@@ -11,8 +11,6 @@ Python and Flask
 
 Directory Structure :
 
-godebian/
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-web/
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      -__init__.py -> Flask based URL handeling, Templating and JSONmethods
