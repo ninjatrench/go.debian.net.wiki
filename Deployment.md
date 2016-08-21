@@ -16,7 +16,9 @@ user@go.debian.net$ sudo bash ./install.sh python3
 
  * Installing postgresql (optional) :   
 `apt-get install postgresql postgresql-contrib -y`
-
+ * Installaing SQLite (It is included in the standard library since Python 2.5) :   
+`pip install pysqlite`   
+`pip3 install pysqlite`   
  * Python 2.6+ :
 ```
 apt-get install python-ipy -y
