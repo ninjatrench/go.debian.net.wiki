@@ -2,8 +2,8 @@
 go.debian.net and Deb.li 
 
 ## Developers :
- * Bernd Zeimetz - [Link](https://github.com/bzed)
- * Harsh Daftary - [Link](https://github.com/ninjatrench)
+ * [Bernd Zeimetz](https://github.com/bzed)
+ * [Harsh Daftary](https://github.com/ninjatrench)
 
 ## Language and Frameworks : 
 Python and Flask
