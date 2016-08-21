@@ -26,3 +26,7 @@ Python and Flask
  * db.py -> SQLalchemy Models for Original URL and metadata associated, wrapper funcs to perform DB activity
  * manage.py -> Top level functions like add_url, add_static_url, update_static_url, get_url and count
  * urlencoder.py -> URL encoding, character escaping etc
+
+## Other URLs:
+ * [API doc](https://github.com/ninjatrench/go.debian.net/wiki/JSON-API-usage)
+ * [Deployment Doc](https://github.com/ninjatrench/go.debian.net/wiki/Deployment)
