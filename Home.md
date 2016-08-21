@@ -1,12 +1,12 @@
 ## Project : 
-go.debian.net and Deb.li 
+[go.debian.net](http://go.debian.net/) and [Deb.li](http://deb.li) 
 
 ## Developers :
  * [Bernd Zeimetz](https://github.com/bzed)
  * [Harsh Daftary](https://github.com/ninjatrench)
 
 ## Language and Frameworks : 
-Python and Flask
+Python, Flask and Jinja2
 
 ## Additional Libraries :
 * Flask
